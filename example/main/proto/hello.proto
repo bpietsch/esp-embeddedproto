@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package hello;
+
+// A simple greeting message used by the example application.
+message Greeting {
+    string name   = 1;
+    uint32 count  = 2;
+}
+
+// A status response paired with the greeting.
+message GreetingResponse {
+    bool   success = 1;
+    string message = 2;
+}

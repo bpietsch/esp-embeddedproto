@@ -1,0 +1,29 @@
+## IDF Component Manager manifest
+## https://docs.espressif.com/projects/idf-component-manager/
+
+version: "1.0.0"
+description: >
+  ESP-IDF component wrapping EmbeddedProto — a C++ Protocol Buffers library
+  for embedded systems — plus CMake helpers to drive the EmbeddedProto
+  protoc code-generator plugin.
+
+url: "https://github.com/your-org/esp-embeddedproto"
+repository: "https://github.com/your-org/esp-embeddedproto.git"
+
+targets:
+  - esp32
+  - esp32s2
+  - esp32s3
+  - esp32c2
+  - esp32c3
+  - esp32c6
+  - esp32h2
+
+dependencies:
+  idf: ">=5.0"
+
+tags:
+  - protobuf
+  - protocol-buffers
+  - serialization
+  - embeddedproto
